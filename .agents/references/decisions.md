@@ -1,6 +1,6 @@
 # Architectural Decisions & Rejected Approaches (ADR Log)
 
-Append-only record of settled decisions and rejected approaches for `tashhhhhh/AJT-Media-Converter`.
+Append-only record of settled decisions and rejected approaches for `tash-agentic/AJT-Media-Converter`.
 
 ## Active Architecture Decisions
 
