@@ -1,6 +1,6 @@
 # AGENTS.md
 
-🍙 An Anki add-on that makes your images small. (`tashhhhhh/AJT-Media-Converter`). Default branch: **`main`**.
+🍙 An Anki add-on that makes your images small. (`tash-agentic/AJT-Media-Converter`). Default branch: **`main`**.
 
 ## Commands
 
